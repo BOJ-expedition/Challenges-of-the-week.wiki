@@ -9,4 +9,4 @@
 | [위장](https://programmers.co.kr/learn/courses/30/lessons/42578) | 순한맛 |
 | [스킬트리](https://programmers.co.kr/learn/courses/30/lessons/49993) | 순한맛 |
 
-[2020W53](https://github.com/BOJ-expedition/Challenges-of-the-week/wiki/2020W53)
+[2020W53 해설 페이지로 이동](https://github.com/BOJ-expedition/Challenges-of-the-week/wiki/2020W53)
