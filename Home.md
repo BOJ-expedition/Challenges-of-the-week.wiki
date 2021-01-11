@@ -8,7 +8,7 @@
 |:------:|:-----:|
 | [조이스틱](https://programmers.co.kr/learn/courses/30/lessons/42860) | 순한맛 |
 | [삼각 달팽이](https://programmers.co.kr/learn/courses/30/lessons/68645) | 순한맛 |
-| [중간점검](https://programmers.co.kr/learn/courses/30/lessons/60062) | 중간맛 |
+| [외벽 점검](https://programmers.co.kr/learn/courses/30/lessons/60062) | 중간맛 |
 
 [2021W01 해설 페이지로 이동](https://github.com/BOJ-expedition/Challenges-of-the-week/wiki/2021W01)
 
